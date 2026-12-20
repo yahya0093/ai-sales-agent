@@ -1,3 +1,8 @@
+> **Problem:** Leads go cold when sales replies are slow or inconsistent across channels.
+> **Solution:** A multi-channel AI sales agent that qualifies leads, recommends offers, handles objections, follows up automatically, and routes conversions.
+> **Stack:** n8n · WhatsApp (WATI / WhatsApp Business API) · Instagram · Messenger · OpenAI · REST APIs
+> **Built by:** [Yahya Nada](https://www.linkedin.com/in/yahya-nada/) — AI Specialist, Al Khobar, Saudi Arabia
+
 # 🤖 Multi-Channel AI Sales Agent
 
 An end-to-end AI-powered sales automation system built with **n8n**, designed to handle customer conversations, qualify leads, recommend suitable offers, manage sales objections, and move customers toward conversion across multiple messaging channels.
